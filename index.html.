@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #173b67;
+            color: white;
+            padding: 35px;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #173b67;
+        }
+
+        a {
+            color: #1769aa;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: #173b67;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Personal Portfolio</h1>
+    <p>First Year CSBS Student</p>
+    <p>Welcome to my portfolio website!</p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>Hello! I am a Computer Science and Business Systems student.
+    I am interested in technology, programming and learning new skills.</p>
+</section>
+
+<section>
+    <h2>My Skills</h2>
+    <p>C Programming | HTML | MATLAB | Communication</p>
+</section>
+
+<section>
+    <h2>My Projects</h2>
+    <p>Smart Classroom Automation</p>
+    <p>River Cleaning Project - Waste to Wealth</p>
+</section>
+
+<section>
+    <h2>Certifications</h2>
+    <p>MATLAB Course</p>
+    <p>Cisco - Introduction to Cybersecurity</p>
+</section>
+
+<section>
+    <h2>Workshops</h2>
+    <p>AI Agentic Workshop</p>
+    <p>Digital Tools Workshop</p>
+</section>
+
+<section>
+    <h2>Contact Me</h2>
+    <p>LinkedIn: <a href="YOUR_LINKEDIN_URL">Visit my LinkedIn</a></p>
+    <p>GitHub: <a href="YOUR_GITHUB_URL">Visit my GitHub</a></p>
+</section>
+
+<footer>
+    <p>© 2026 My Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
