@@ -1,91 +1,70 @@
-
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Personal Portfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f7fc;
-            margin: 0;
-            text-align: center;
-        }
-
-        header {
-            background-color: #173b67;
-            color: white;
-            padding: 35px;
-        }
-
-        section {
-            background: white;
-            margin: 20px;
-            padding: 25px;
-            border-radius: 10px;
-        }
-
-        h2 {
-            color: #173b67;
-        }
-
-        a {
-            color: #1769aa;
-            text-decoration: none;
-        }
-
-        footer {
-            background-color: #173b67;
-            color: white;
-            padding: 15px;
-        }
-    </style>
+<title>Bharathi Abinaya V | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;margin:0;background:#f4f6f9;color:#222}
+.header{background:#1a3a5f;color:white;text-align:center;padding:40px 20px}
+.header h1{margin:0;font-size:32px}
+.header p{margin:5px}
+.section{background:white;margin:15px;padding:20px;border-radius:10px}
+h2{color:#1a3a5f;border-bottom:2px solid #1a3a5f;padding-bottom:5px}
+.card{background:#eef3f9;padding:12px;border-radius:8px;margin:8px 0}
+a{color:#1a3a5f;font-weight:bold;text-decoration:none}
+.btn{background:#1a3a5f;color:white;padding:10px 20px;border-radius:20px;display:inline-block}
+</style>
 </head>
 <body>
 
-<header>
-    <h1>My Personal Portfolio</h1>
-    <p>First Year CSBS Student</p>
-    <p>Welcome to my portfolio website!</p>
-</header>
+<div class="header">
+<h1>BHARATHI ABINAYA V</h1>
+<p>B.Tech Computer Science & Business Systems</p>
+<p>KPR Institute of Engineering and Technology, Coimbatore</p>
+<p>26cb006@kpriet.ac.in | github.com/bharathiabinayav-cpu</p>
+</div>
 
-<section>
-    <h2>About Me</h2>
-    <p>Hello! I am a Computer Science and Business Systems student.
-    I am interested in technology, programming and learning new skills.</p>
-</section>
+<div class="section">
+<h2>About Me</h2>
+<p>1st year CSBS student passionate about AI, Robotics, and Web Development. SIH Finalist and State-level athlete.</p>
+</div>
 
-<section>
-    <h2>My Skills</h2>
-    <p>C Programming | HTML | MATLAB | Communication</p>
-</section>
+<div class="section">
+<h2>Skills</h2>
+<p>Python | C | HTML | CSS | MATLAB | AI Tools | MS Office</p>
+</div>
 
-<section>
-    <h2>My Projects</h2>
-    <p>Smart Classroom Automation</p>
-    <p>River Cleaning Project - Waste to Wealth</p>
-</section>
+<div class="section">
+<h2>Projects</h2>
+<div class="card"><b>Smart Street Light</b><br>IoT-based automatic street light system to save energy.</div>
+<div class="card"><b>River Cleaning Machine</b><br>Robotics project for cleaning floating waste in rivers.</div>
+</div>
 
-<section>
-    <h2>Certifications</h2>
-    <p>MATLAB Course</p>
-    <p>Cisco - Introduction to Cybersecurity</p>
-</section>
+<div class="section">
+<h2>Certifications - International Level</h2>
+<p>✅ Cisco - Introduction to Cybersecurity</p>
+<p>✅ MATLAB Onramp - MathWorks</p>
+<p>✅ AWS Training - Fundamentals</p>
+</div>
 
-<section>
-    <h2>Workshops</h2>
-    <p>AI Agentic Workshop</p>
-    <p>Digital Tools Workshop</p>
-</section>
+<div class="section">
+<h2>Workshops & Webinars</h2>
+<p>✅ Be10x - AI Tools Workshop</p>
+<p>✅ EC-Council - Cybersecurity Webinar</p>
+</div>
 
-<section>
-    <h2>Contact Me</h2>
-    <p>LinkedIn: <a href="YOUR_LINKEDIN_URL">Visit my LinkedIn</a></p>
-    <p>GitHub: <a href="YOUR_GITHUB_URL">Visit my GitHub</a></p>
-</section>
+<div class="section">
+<h2>Achievements</h2>
+<p>🏆 Smart India Hackathon - Intra-college Finalist</p>
+<p>🏆 FUSION Hackathon - Participant</p>
+<p>🏅 State-level Athlete - Javelin, Discus, Relay</p>
+</div>
 
-<footer>
-    <p>© 2026 My Personal Portfolio</p>
-</footer>
+<div class="section" style="text-align:center">
+<h2>Contact Me</h2>
+<a class="btn" href="mailto:26cb006@kpriet.ac.in">Email Me</a><br><br>
+<a href="https://github.com/bharathiabinayav-cpu">My GitHub</a>
+</div>
 
 </body>
 </html>
